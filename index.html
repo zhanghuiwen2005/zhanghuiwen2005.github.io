@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>张慧雯 | 个人简历 · 数字媒体技术 × AI</title>
-<meta name="description" content="张慧雯的个人简历 — 数字媒体技术专业，自学 AI 并有 AIGC 实操与获奖经历，求职多模态数据标注方向实习">
+<meta name="description" content="张慧雯的个人简历 — 数字媒体技术专业在读，AIGC 创作双奖得主，求职多模态数据标注方向实习">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💜</text></svg>">
 <style>
 :root{
@@ -31,7 +31,7 @@ body{
 nav{position:sticky;top:0;z-index:50;background:rgba(250,249,254,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
 .nav-inner{max-width:1000px;margin:0 auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between}
 .logo{font-weight:800;font-size:17px;color:var(--primary-deep);letter-spacing:.5px}
-.nav-links{display:flex;gap:20px;flex-wrap:wrap}
+.nav-links{display:flex;gap:18px;flex-wrap:wrap}
 .nav-links a{color:var(--muted);text-decoration:none;font-size:14px;transition:color .2s}
 .nav-links a:hover{color:var(--primary)}
 
@@ -39,7 +39,7 @@ header{padding:64px 0 56px;text-align:center}
 h1{font-size:clamp(30px,5vw,46px);letter-spacing:2px}
 h1 .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .role{margin-top:10px;color:var(--muted);font-size:clamp(15px,2.4vw,18px)}
-.tagline{margin-top:6px;color:var(--muted);font-size:14.5px}
+.tagline{margin-top:6px;color:var(--muted);font-size:14.5px;min-height:1.8em}
 .tagline .cursor{display:inline-block;width:2px;height:1.05em;background:var(--primary);vertical-align:-0.12em;margin-left:3px;animation:blink 1s step-end infinite}
 @keyframes blink{50%{opacity:0}}
 .intent{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:9px 20px;border-radius:999px;background:var(--primary-soft);border:1px solid #ddd3f5;color:var(--primary-deep);font-size:14px;font-weight:600}
@@ -69,6 +69,23 @@ section{padding:52px 0}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chip{padding:7px 16px;border-radius:999px;background:var(--primary-soft);border:1px solid #e4dcf7;color:var(--text);font-size:13.5px;transition:all .2s}
 .chip:hover{border-color:var(--primary);color:var(--primary-deep);transform:translateY(-2px)}
+
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.filter-btn{padding:8px 18px;border-radius:999px;border:1px solid var(--border);background:#fff;color:var(--muted);font-size:13.5px;cursor:pointer;transition:all .2s}
+.filter-btn.active{background:var(--grad);color:#fff;border-color:transparent}
+.filter-btn:hover:not(.active){border-color:var(--accent)}
+.works-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.work{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.work.hide{display:none}
+.work .media{width:100%;background:#f2eefb;display:block}
+.work .media img,.work .media video{width:100%;display:block}
+.work .media video{max-height:340px;object-fit:contain;background:#000}
+.work .info{padding:18px 20px 20px}
+.work .cat{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;color:var(--primary-deep);background:var(--primary-soft);border-radius:999px;padding:3px 12px;margin-bottom:9px}
+.work h3{font-size:15.5px;color:var(--text);margin-bottom:6px}
+.work p{color:var(--muted);font-size:13.5px}
+.work.full{grid-column:1/-1}
+.work.full .media video{max-height:420px}
 
 .timeline{position:relative;padding-left:26px;border-left:2px solid #ddd3f5}
 .tl-item{position:relative;padding-bottom:26px}
@@ -101,7 +118,7 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
 #toTop:hover{border-color:var(--primary)}
 
 @media (max-width:760px){
-  .about-grid,.honors{grid-template-columns:1fr}
+  .about-grid,.honors,.works-grid{grid-template-columns:1fr}
   header{padding:44px 0 40px}
   section{padding:40px 0}
   .nav-links{display:none}
@@ -119,8 +136,8 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
       <a href="#about">关于我</a>
       <a href="#edu">教育经历</a>
       <a href="#skills">技能</a>
+      <a href="#works">作品展示</a>
       <a href="#honors">荣誉奖项</a>
-      <a href="#campus">校园经历</a>
       <a href="#contact">联系我</a>
     </div>
   </div>
@@ -129,12 +146,12 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
 <header>
   <div class="wrap">
     <h1>你好，我是 <span class="grad-text">张慧雯</span></h1>
-    <p class="role">数字媒体技术专业 · AI 应用探索者</p>
+    <p class="role">数字媒体技术专业在读 · AIGC 创作者</p>
     <p class="tagline"><span id="typed"></span><span class="cursor"></span></p>
     <div class="intent"><span class="dot"></span>求职意向：多模态数据标注实习生（AI 方向 · 长春）</div>
     <div class="hero-btns">
       <a class="btn btn-primary" href="#contact">联系我</a>
-      <a class="btn btn-ghost" href="https://github.com/zhanghuiwen2005" target="_blank" rel="noopener">GitHub 主页</a>
+      <a class="btn btn-ghost" href="#works">查看作品</a>
     </div>
   </div>
 </header>
@@ -142,19 +159,19 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
 <section id="about">
   <div class="wrap">
     <h2 class="sec-title reveal">关于我</h2>
-    <p class="sec-sub reveal">ABOUT ME</p>
+    <p class="sec-sub reveal">WHY ME · 我与多模态数据标注的契合点</p>
     <div class="about-grid">
       <div class="card reveal">
-        <h3>🎓 设计科班出身</h3>
-        <p>数字媒体技术专业在读，专业排名年级前 10%。系统学习视觉设计与用户界面设计，审美素养与细节把控是我的基本功。</p>
+        <h3>🎨 审美与细节敏感度</h3>
+        <p>设计科班出身，摄影大赛一等奖。长期训练出的图像审美与细节把控力，正是图像、视频类数据标注与质量审核最需要的底层能力。</p>
       </div>
       <div class="card reveal">
-        <h3>🤖 自学 AI · 实操派</h3>
-        <p>持续自学人工智能并积累实际操作经验，在 AIGC 创作赛中获得二等奖。熟练使用 AI 工具辅助设计与创作，乐于探索新技术。</p>
+        <h3>🤖 懂 AI 的创作者</h3>
+        <p>持续自学 AI 并深度实操 AIGC 创作，斩获市级 AIGC 赛道二等奖与校级 AIGC 创作赛一等奖，理解 AI 生成内容的特征与常见缺陷。</p>
       </div>
       <div class="card reveal">
-        <h3>🎯 长期深耕 AI 行业</h3>
-        <p>希望以多模态数据标注为切入点，理解数据、理解模型，把设计专业带来的图像与审美敏感度转化为标注质量的优势。</p>
+        <h3>🤝 靠谱的执行者</h3>
+        <p>担任班长带领班级获"优秀班集体"，任新生小辅导员获评优秀。规范执行、耐心细致、善于沟通协作，能稳定输出高质量工作成果。</p>
       </div>
     </div>
   </div>
@@ -167,9 +184,9 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
     <div class="timeline reveal">
       <div class="tl-item">
         <h3>天津电子信息职业技术学院 · 数字媒体技术</h3>
-        <div class="time">2024.09 — 至今 · 本科在读</div>
+        <div class="time">2024.09 — 至今 · 在读</div>
         <ul>
-          <li><strong>专业排名：年级前 10%</strong></li>
+          <li><strong>专业排名：年级前 10%</strong>，连续多学期获学院单项奖学金</li>
           <li>主修课程：数字媒体艺术设计、PS/AI 工具应用、视觉传达设计、用户界面设计、摄影摄像技术</li>
           <li>学术实践：带领团队完成课程设计项目与比赛，参与校园文创产品设计（校园活动海报、周边视觉物料）</li>
         </ul>
@@ -184,24 +201,25 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
     <p class="sec-sub reveal">SKILLS</p>
     <div class="card reveal">
       <div class="skill-group">
-        <h3>🖌️ 设计与创作工具</h3>
+        <h3>🖌️ 设计与影像工具</h3>
         <div class="chips">
           <span class="chip">Photoshop</span>
           <span class="chip">Illustrator</span>
           <span class="chip">After Effects</span>
+          <span class="chip">剪映</span>
           <span class="chip">Axure</span>
           <span class="chip">墨刀</span>
-          <span class="chip">剪映</span>
+          <span class="chip">摄影</span>
         </div>
       </div>
       <div class="skill-group">
         <h3>🧠 AI 相关能力</h3>
         <div class="chips">
-          <span class="chip">AIGC 工具实操</span>
-          <span class="chip">AI 辅助设计与创作</span>
+          <span class="chip">AIGC 视频生成</span>
+          <span class="chip">AI 图像创作</span>
+          <span class="chip">提示词设计</span>
           <span class="chip">多模态内容理解</span>
-          <span class="chip">提示词撰写</span>
-          <span class="chip">自学跟进 AI 前沿动态</span>
+          <span class="chip">AI 工作流搭建</span>
         </div>
       </div>
       <div class="skill-group">
@@ -219,51 +237,131 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
   </div>
 </section>
 
+<section id="works">
+  <div class="wrap">
+    <h2 class="sec-title reveal">作品展示</h2>
+    <p class="sec-sub reveal">PORTFOLIO · AI 创作与设计作品精选</p>
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-f="all">全部</button>
+      <button class="filter-btn" data-f="ai">AI 创作</button>
+      <button class="filter-btn" data-f="ux">交互设计</button>
+      <button class="filter-btn" data-f="design">平面设计</button>
+    </div>
+    <div class="works-grid">
+
+      <div class="card work full reveal" data-cat="ai">
+        <div class="media">
+          <video controls preload="metadata" playsinline poster="https://sfile.chatglm.cn/workspace/image/8b/8b3428689f.webp">
+            <source src="https://sfile.chatglm.cn/workspace/video/d0/d049bbe63b.mp4" type="video/mp4">
+            您的浏览器不支持视频播放。
+          </video>
+        </div>
+        <div class="info">
+          <span class="cat">AI 创作 · AIGC 视频</span>
+          <h3>《津门夜韵》天津城市 AI 宣传片（102 秒）</h3>
+          <p>使用 Hailuo AI（MiniMax）生成的城市题材短片。从分镜构思、提示词撰写、素材筛选到剪辑配乐全流程独立完成，对 AI 生成画面的一致性控制与瑕疵识别有大量一手经验。</p>
+        </div>
+      </div>
+
+      <div class="card work reveal" data-cat="ux">
+        <div class="media"><img src="https://sfile.chatglm.cn/workspace/image/c0/c091a152f4.jpg" alt="拾镜APP交互设计作品" loading="lazy"></div>
+        <div class="info">
+          <span class="cat">交互设计 · 课程作品</span>
+          <h3>《拾镜 APP》摄影社交应用原型</h3>
+          <p>使用墨刀制作的完整交互原型，涵盖登录、通讯录、瀑布流首页、个人主页等 6 大模块，统一粉色系视觉语言。📱 海报右下角二维码可扫码体验真实交互流程。</p>
+        </div>
+      </div>
+
+      <div class="card work reveal" data-cat="ux">
+        <div class="media">
+          <video controls preload="metadata" playsinline loop muted>
+            <source src="https://sfile.chatglm.cn/workspace/video/1a/1a01203ca3.mp4" type="video/mp4">
+            您的浏览器不支持视频播放。
+          </video>
+        </div>
+        <div class="info">
+          <span class="cat">交互设计 · 动效</span>
+          <h3>手机主题锁屏动效设计（8 秒）</h3>
+          <p>彩虹渐变主题的锁屏动画设计，注重色彩情绪与动画节奏的配合，具备 AE / 剪映动效制作能力。</p>
+        </div>
+      </div>
+
+      <div class="card work reveal" data-cat="design">
+        <div class="media"><img src="https://sfile.chatglm.cn/workspace/image/9c/9ce0e3aabe.jpg" alt="环保主题展览海报" loading="lazy"></div>
+        <div class="info">
+          <span class="cat">平面设计 · 海报</span>
+          <h3>环保主题展览海报</h3>
+          <p>为天津美术馆环保主题展设计的户外海报，采用绿叶与城市街景双重曝光拼贴手法，传递"城市与自然共生"的理念。</p>
+        </div>
+      </div>
+
+      <div class="card work reveal" data-cat="design">
+        <div class="media"><img src="https://sfile.chatglm.cn/workspace/image/5d/5d77197105.jpg" alt="时尚杂志风海报" loading="lazy"></div>
+        <div class="info">
+          <span class="cat">平面设计 · 海报</span>
+          <h3>时尚杂志风海报《时尚易朽 风格永存》</h3>
+          <p>黑白时尚大片排版设计，中英文字体混排与网格构图的杂志感版式训练。</p>
+        </div>
+      </div>
+
+      <div class="card work reveal" data-cat="design">
+        <div class="media"><img src="https://sfile.chatglm.cn/workspace/image/cc/ccfc02470a.jpg" alt="SAP主题海报" loading="lazy"></div>
+        <div class="info">
+          <span class="cat">平面设计 · 海报</span>
+          <h3>SAP Leonardo 联合创新日主题海报</h3>
+          <p>科技感线描风格商业主题海报，深色星空背景与品牌色渐变的人物场景插画结合。</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <section id="honors">
   <div class="wrap">
     <h2 class="sec-title reveal">荣誉奖项</h2>
     <p class="sec-sub reveal">HONORS &amp; AWARDS</p>
     <div class="honors">
       <div class="card honor reveal">
-        <div class="medal">🏅</div>
-        <div>
-          <h3>米兰设计周中国高校设计学科师生优秀作品展 · 天津赛区二等奖</h3>
-          <p>国家级设计赛事平台，作品经校级选拔晋级赛区评审</p>
-        </div>
-      </div>
-      <div class="card honor reveal">
         <div class="medal">🏆</div>
         <div>
-          <h3>"津彩智绘 · AI 创生未来" AIGC 创作赛 · 二等奖</h3>
-          <p>以 AI 生成内容为核心的比赛，体现 AI 工具的实际运用与创作能力</p>
+          <h3>天津市"莲年有余"主题创作赛 · AIGC 赛道二等奖</h3>
+          <p>市级创作赛事，AI 生成内容赛道</p>
         </div>
       </div>
       <div class="card honor reveal">
         <div class="medal">🥇</div>
         <div>
-          <h3>数字艺术学院第五届学业作品展 · 一等奖</h3>
-          <p>学院专业作品展最高奖项（2026-2027 第一学期）</p>
+          <h3>校第二届 AIGC 创作赛 · 非遗赛道一等奖</h3>
+          <p>以 AI 创作呈现非遗主题，获赛道最高奖项</p>
         </div>
       </div>
       <div class="card honor reveal">
-        <div class="medal">🥉</div>
+        <div class="medal">📸</div>
         <div>
-          <h3>数字艺术学院第四届学业作品展 · 三等奖</h3>
-          <p>学院专业作品展获奖（2024-2025 第一学期）</p>
+          <h3>数字艺术学院摄影大赛一等奖</h3>
+          <p>学院摄影赛事最高奖项</p>
+        </div>
+      </div>
+      <div class="card honor reveal">
+        <div class="medal">🥇</div>
+        <div>
+          <h3>数字艺术学院第五届学业优秀作品展一等奖</h3>
+          <p>学院专业作品展最高奖项</p>
+        </div>
+      </div>
+      <div class="card honor reveal">
+        <div class="medal">🏅</div>
+        <div>
+          <h3>米兰设计周中国高校设计学科师生优秀作品展 · 天津赛区二等奖</h3>
+          <p>国际设计赛事平台，作品经校级选拔晋级赛区评审</p>
         </div>
       </div>
       <div class="card honor reveal">
         <div class="medal">⭐</div>
         <div>
-          <h3>多项单项奖学金</h3>
-          <p>2024-2025、2025-2026 学年连续获得学院单项奖学金</p>
-        </div>
-      </div>
-      <div class="card honor reveal">
-        <div class="medal">💙</div>
-        <div>
-          <h3>"优秀班集体" / "优秀小辅导员" 荣誉</h3>
-          <p>所带班级获评优秀班集体，个人获评优秀小辅导员</p>
+          <h3>学院单项奖学金（连续多学期）</h3>
+          <p>2024-2025、2025-2026 学年连续获得</p>
         </div>
       </div>
     </div>
@@ -317,10 +415,10 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
 
 <script>
 const phrases=[
-  "专业排名年级前 10%，设计功底扎实 ✨",
-  "AIGC 创作赛二等奖，AI 实操经验 🏆",
-  "自学 AI，目标长期深耕人工智能行业 🚀",
-  "用设计的审美与细致，保障数据标注质量 🎯"
+  "数字媒体技术在读，年级前 10% ✨",
+  "市级 AIGC 二等奖 + 校级一等奖，AI 实操派 🏆",
+  "从 AIGC 创作到多模态数据，长期深耕 AI 🚀",
+  "用设计的审美与细致，守护数据质量 🎯"
 ];
 let pi=0,ci=0,deleting=false;
 const typed=document.getElementById("typed");
@@ -333,7 +431,18 @@ const typed=document.getElementById("typed");
   else{deleting=false;pi=(pi+1)%phrases.length;setTimeout(type,320);}
 })();
 
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target);}}),{threshold:.1});
+document.querySelectorAll(".filter-btn").forEach(btn=>{
+  btn.addEventListener("click",()=>{
+    document.querySelectorAll(".filter-btn").forEach(b=>b.classList.remove("active"));
+    btn.classList.add("active");
+    const f=btn.dataset.f;
+    document.querySelectorAll(".work").forEach(w=>{
+      w.classList.toggle("hide",f!=="all"&&w.dataset.cat!==f);
+    });
+  });
+});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target);}}),{threshold:.08});
 document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 
 const toTop=document.getElementById("toTop");

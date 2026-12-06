@@ -3,149 +3,138 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>张辉文 | 个人网站</title>
-<meta name="description" content="张辉文的个人网站 — 关于我、技能、项目与联系方式">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+<title>张慧雯 | 个人简历 · 数字媒体技术 × AI</title>
+<meta name="description" content="张慧雯的个人简历 — 数字媒体技术专业，自学 AI 并有 AIGC 实操与获奖经历，求职多模态数据标注方向实习">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💜</text></svg>">
 <style>
 :root{
-  --bg:#0b0f19;
-  --bg-soft:#111827;
-  --card:#161f31;
-  --border:#243049;
-  --text:#e5edf8;
-  --muted:#8fa0bd;
-  --accent:#5eead4;
-  --accent2:#818cf8;
-  --grad:linear-gradient(120deg,#5eead4,#818cf8 55%,#e879f9);
+  --bg:#faf9fe;
+  --card:#ffffff;
+  --border:#e8e3f6;
+  --text:#26203a;
+  --muted:#6f6a85;
+  --primary:#7c3aed;
+  --primary-deep:#5b21b6;
+  --primary-soft:#f3effc;
+  --accent:#c084fc;
+  --grad:linear-gradient(135deg,#7c3aed,#a855f7 55%,#d946ef);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
   font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
-  background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden;
+  background:var(--bg);color:var(--text);line-height:1.75;overflow-x:hidden;
 }
-/* ---- 背景光晕 ---- */
-.glow{position:fixed;border-radius:50%;filter:blur(120px);opacity:.22;pointer-events:none;z-index:0}
-.glow1{width:520px;height:520px;background:var(--accent);top:-180px;left:-120px}
-.glow2{width:480px;height:480px;background:var(--accent2);top:30%;right:-160px}
-.glow3{width:420px;height:420px;background:#e879f9;bottom:-160px;left:30%}
-.wrap{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:0 24px}
+.topbar{height:5px;background:var(--grad)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
 
-/* ---- 导航 ---- */
-nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(11,15,25,.72);border-bottom:1px solid var(--border)}
-.nav-inner{max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
-.logo{font-weight:800;font-size:18px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.nav-links{display:flex;gap:26px}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14.5px;transition:color .2s}
-.nav-links a:hover{color:var(--accent)}
+nav{position:sticky;top:0;z-index:50;background:rgba(250,249,254,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-inner{max-width:1000px;margin:0 auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;font-size:17px;color:var(--primary-deep);letter-spacing:.5px}
+.nav-links{display:flex;gap:20px;flex-wrap:wrap}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;transition:color .2s}
+.nav-links a:hover{color:var(--primary)}
 
-/* ---- Hero ---- */
-header{padding:110px 0 90px;text-align:center}
-.avatar{width:128px;height:128px;border-radius:50%;border:3px solid transparent;background:var(--grad) border-box;box-shadow:0 12px 40px rgba(129,140,248,.35);animation:float 5s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-header h1{margin-top:28px;font-size:clamp(30px,5vw,52px);letter-spacing:.5px}
-.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-header p.tagline{margin-top:14px;color:var(--muted);font-size:clamp(15px,2.4vw,19px);max-width:640px;margin-inline:auto}
-.tagline .cursor{display:inline-block;width:2px;height:1.1em;background:var(--accent);vertical-align:-0.15em;margin-left:4px;animation:blink 1s step-end infinite}
+header{padding:64px 0 56px;text-align:center}
+h1{font-size:clamp(30px,5vw,46px);letter-spacing:2px}
+h1 .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{margin-top:10px;color:var(--muted);font-size:clamp(15px,2.4vw,18px)}
+.tagline{margin-top:6px;color:var(--muted);font-size:14.5px}
+.tagline .cursor{display:inline-block;width:2px;height:1.05em;background:var(--primary);vertical-align:-0.12em;margin-left:3px;animation:blink 1s step-end infinite}
 @keyframes blink{50%{opacity:0}}
-.hero-btns{margin-top:36px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:600;transition:transform .2s,box-shadow .2s}
+.intent{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:9px 20px;border-radius:999px;background:var(--primary-soft);border:1px solid #ddd3f5;color:var(--primary-deep);font-size:14px;font-weight:600}
+.intent .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.4)}50%{box-shadow:0 0 0 6px rgba(34,197,94,0)}}
+.hero-btns{margin-top:26px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 24px;border-radius:999px;text-decoration:none;font-size:14.5px;font-weight:600;transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px)}
-.btn-primary{background:var(--grad);color:#0b0f19;box-shadow:0 8px 24px rgba(94,234,212,.25)}
-.btn-ghost{color:var(--text);border:1px solid var(--border);background:rgba(255,255,255,.03)}
-.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn-primary{background:var(--grad);color:#fff;box-shadow:0 8px 22px rgba(124,58,237,.28)}
+.btn-ghost{color:var(--primary-deep);border:1px solid var(--border);background:#fff}
+.btn-ghost:hover{border-color:var(--accent)}
 
-/* ---- 区块 ---- */
-section{padding:72px 0}
-.sec-title{font-size:clamp(22px,3.4vw,30px);margin-bottom:8px}
-.sec-title::before{content:"# ";color:var(--accent)}
-.sec-sub{color:var(--muted);font-size:15px;margin-bottom:36px}
-.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:26px;transition:transform .25s,border-color .25s,box-shadow .25s}
-.card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+section{padding:52px 0}
+.sec-title{font-size:clamp(21px,3.2vw,27px);margin-bottom:6px;color:var(--text)}
+.sec-title::before{content:"◆ ";color:var(--primary);font-size:.8em;vertical-align:.12em}
+.sec-sub{color:var(--muted);font-size:13.5px;margin-bottom:28px;letter-spacing:1px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px 24px;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 12px 28px rgba(124,58,237,.1)}
+.card h3{font-size:16.5px;margin-bottom:8px;color:var(--primary-deep)}
+.card p{color:var(--muted);font-size:14.5px}
 
-/* ---- 关于 ---- */
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.about-grid .card p{color:var(--muted);font-size:15px}
-.about-grid .card h3{margin-bottom:10px;font-size:17px}
-.about-grid .card h3 span{margin-right:8px}
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 
-/* ---- 技能 ---- */
-.skills{display:flex;flex-wrap:wrap;gap:12px}
-.skill{padding:9px 18px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.03);font-size:14.5px;color:var(--text);transition:all .2s}
-.skill:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.skill-group{margin-bottom:18px}
+.skill-group:last-child{margin-bottom:0}
+.skill-group h3{font-size:15.5px;color:var(--primary-deep);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:7px 16px;border-radius:999px;background:var(--primary-soft);border:1px solid #e4dcf7;color:var(--text);font-size:13.5px;transition:all .2s}
+.chip:hover{border-color:var(--primary);color:var(--primary-deep);transform:translateY(-2px)}
 
-/* ---- 项目 ---- */
-.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
-.proj h3{font-size:18px;margin-bottom:10px}
-.proj p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
-.tag{font-size:12.5px;padding:4px 12px;border-radius:999px;background:rgba(94,234,212,.1);color:var(--accent);border:1px solid rgba(94,234,212,.25)}
-.proj-link{display:inline-block;margin-top:16px;color:var(--accent2);text-decoration:none;font-size:14px;font-weight:600}
-.proj-link:hover{text-decoration:underline}
-
-/* ---- 时间线 ---- */
-.timeline{position:relative;padding-left:28px;border-left:2px solid var(--border)}
-.tl-item{position:relative;padding-bottom:30px}
+.timeline{position:relative;padding-left:26px;border-left:2px solid #ddd3f5}
+.tl-item{position:relative;padding-bottom:26px}
 .tl-item:last-child{padding-bottom:0}
-.tl-item::before{content:"";position:absolute;left:-35px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--grad);box-shadow:0 0 12px rgba(129,140,248,.6)}
-.tl-item h3{font-size:16.5px}
-.tl-item .time{color:var(--accent);font-size:13px;margin:2px 0 6px}
-.tl-item p{color:var(--muted);font-size:14.5px}
+.tl-item::before{content:"";position:absolute;left:-33px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 4px var(--primary-soft)}
+.tl-item h3{font-size:16px}
+.tl-item .time{color:var(--primary);font-size:13px;font-weight:600;margin:1px 0 5px}
+.tl-item p,.tl-item li{color:var(--muted);font-size:14.5px}
+.tl-item ul{padding-left:20px;margin-top:4px}
+.tl-item li{margin-bottom:3px}
 
-/* ---- 联系 ---- */
+.honors{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.honor{display:flex;gap:14px;align-items:flex-start}
+.honor .medal{font-size:26px;line-height:1.2}
+.honor h3{font-size:15px;margin-bottom:4px;color:var(--text)}
+.honor p{font-size:13px}
+
 .contact{text-align:center}
-.contact-links{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:28px}
-.contact-links a{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);text-decoration:none;font-size:15px;transition:all .2s}
-.contact-links a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-3px)}
+.contact-links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.contact-links a{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:12px;border:1px solid var(--border);background:#fff;color:var(--text);text-decoration:none;font-size:14.5px;transition:all .2s}
+.contact-links a:hover{border-color:var(--primary);color:var(--primary-deep);transform:translateY(-3px)}
 
-/* ---- 页脚 ---- */
-footer{border-top:1px solid var(--border);padding:30px 0;text-align:center;color:var(--muted);font-size:13.5px}
-footer .heart{color:#f472b6}
+footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color:var(--muted);font-size:13px}
 
-/* ---- 入场动画 ---- */
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
 .reveal.on{opacity:1;transform:none}
 
-/* ---- 回到顶部 ---- */
-#toTop{position:fixed;right:24px;bottom:24px;width:46px;height:46px;border-radius:50%;border:1px solid var(--border);background:var(--card);color:var(--accent);font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:all .3s;z-index:60}
+#toTop{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:#fff;color:var(--primary);font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:all .3s;z-index:60;box-shadow:0 6px 18px rgba(124,58,237,.15)}
 #toTop.show{opacity:1;pointer-events:auto}
-#toTop:hover{border-color:var(--accent)}
+#toTop:hover{border-color:var(--primary)}
 
-@media (max-width:640px){
-  .about-grid{grid-template-columns:1fr}
-  .nav-links{gap:14px}
-  header{padding:80px 0 60px}
-  section{padding:56px 0}
+@media (max-width:760px){
+  .about-grid,.honors{grid-template-columns:1fr}
+  header{padding:44px 0 40px}
+  section{padding:40px 0}
+  .nav-links{display:none}
 }
 </style>
 </head>
 <body>
 
-<div class="glow glow1"></div>
-<div class="glow glow2"></div>
-<div class="glow glow3"></div>
+<div class="topbar"></div>
 
 <nav>
   <div class="nav-inner">
-    <div class="logo">zhanghuiwen.dev</div>
+    <div class="logo">张慧雯 · 简历</div>
     <div class="nav-links">
-      <a href="#about">关于</a>
+      <a href="#about">关于我</a>
+      <a href="#edu">教育经历</a>
       <a href="#skills">技能</a>
-      <a href="#projects">项目</a>
-      <a href="#timeline">经历</a>
-      <a href="#contact">联系</a>
+      <a href="#honors">荣誉奖项</a>
+      <a href="#campus">校园经历</a>
+      <a href="#contact">联系我</a>
     </div>
   </div>
 </nav>
 
 <header>
   <div class="wrap">
-    <img class="avatar" src="https://avatars.githubusercontent.com/u/365226830?v=4" alt="头像">
-    <h1>你好，我是 <span class="grad-text">张辉文</span> 👋</h1>
+    <h1>你好，我是 <span class="grad-text">张慧雯</span></h1>
+    <p class="role">数字媒体技术专业 · AI 应用探索者</p>
     <p class="tagline"><span id="typed"></span><span class="cursor"></span></p>
+    <div class="intent"><span class="dot"></span>求职意向：多模态数据标注实习生（AI 方向 · 长春）</div>
     <div class="hero-btns">
-      <a class="btn btn-primary" href="#projects">查看我的项目</a>
-      <a class="btn btn-ghost" href="https://github.com/zhanghuiwen2005" target="_blank" rel="noopener">⭐ GitHub 主页</a>
+      <a class="btn btn-primary" href="#contact">联系我</a>
+      <a class="btn btn-ghost" href="https://github.com/zhanghuiwen2005" target="_blank" rel="noopener">GitHub 主页</a>
     </div>
   </div>
 </header>
@@ -153,23 +142,37 @@ footer .heart{color:#f472b6}
 <section id="about">
   <div class="wrap">
     <h2 class="sec-title reveal">关于我</h2>
-    <p class="sec-sub reveal">Who am I</p>
+    <p class="sec-sub reveal">ABOUT ME</p>
     <div class="about-grid">
       <div class="card reveal">
-        <h3>🚀 自我介绍</h3>
-        <p>我是一名热爱技术的开发者，喜欢用代码解决实际问题，对 Web 开发和新技术保持强烈的好奇心。相信持续学习与动手实践是成长的最好方式。</p>
+        <h3>🎓 设计科班出身</h3>
+        <p>数字媒体技术专业在读，专业排名年级前 10%。系统学习视觉设计与用户界面设计，审美素养与细节把控是我的基本功。</p>
       </div>
       <div class="card reveal">
-        <h3>🎯 我在做的事</h3>
-        <p>目前专注于 Web 全栈开发与个人项目实践，同时不断探索云计算、开源社区与效率工具，希望用技术创造有价值的产品。</p>
+        <h3>🤖 自学 AI · 实操派</h3>
+        <p>持续自学人工智能并积累实际操作经验，在 AIGC 创作赛中获得二等奖。熟练使用 AI 工具辅助设计与创作，乐于探索新技术。</p>
       </div>
       <div class="card reveal">
-        <h3>💡 我信奉的理念</h3>
-        <p>简单优于复杂，清晰优于聪明。写可维护的代码，做有用的产品，保持真诚与开放的心态。</p>
+        <h3>🎯 长期深耕 AI 行业</h3>
+        <p>希望以多模态数据标注为切入点，理解数据、理解模型，把设计专业带来的图像与审美敏感度转化为标注质量的优势。</p>
       </div>
-      <div class="card reveal">
-        <h3>☕ 工作之外</h3>
-        <p>喜欢阅读、运动和探索新鲜事物，也乐于在社区里分享所学，结识志同道合的朋友。</p>
+    </div>
+  </div>
+</section>
+
+<section id="edu">
+  <div class="wrap">
+    <h2 class="sec-title reveal">教育经历</h2>
+    <p class="sec-sub reveal">EDUCATION</p>
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <h3>天津电子信息职业技术学院 · 数字媒体技术</h3>
+        <div class="time">2024.09 — 至今 · 本科在读</div>
+        <ul>
+          <li><strong>专业排名：年级前 10%</strong></li>
+          <li>主修课程：数字媒体艺术设计、PS/AI 工具应用、视觉传达设计、用户界面设计、摄影摄像技术</li>
+          <li>学术实践：带领团队完成课程设计项目与比赛，参与校园文创产品设计（校园活动海报、周边视觉物料）</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -177,38 +180,167 @@ footer .heart{color:#f472b6}
 
 <section id="skills">
   <div class="wrap">
-    <h2 class="sec-title reveal">技能栈</h2>
-    <p class="sec-sub reveal">Skills &amp; Tools</p>
-    <div class="skills reveal">
-      <span class="skill">HTML5 / CSS3</span>
-      <span class="skill">JavaScript</span>
-      <span class="skill">Python</span>
-      <span class="skill">Git / GitHub</span>
-      <span class="skill">Linux</span>
-      <span class="skill">SQL</span>
-      <span class="skill">Node.js</span>
-      <span class="skill">Markdown</span>
-      <span class="skill">Docker（学习中）</span>
-      <span class="skill">AI 工具</span>
+    <h2 class="sec-title reveal">专业技能</h2>
+    <p class="sec-sub reveal">SKILLS</p>
+    <div class="card reveal">
+      <div class="skill-group">
+        <h3>🖌️ 设计与创作工具</h3>
+        <div class="chips">
+          <span class="chip">Photoshop</span>
+          <span class="chip">Illustrator</span>
+          <span class="chip">After Effects</span>
+          <span class="chip">Axure</span>
+          <span class="chip">墨刀</span>
+          <span class="chip">剪映</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>🧠 AI 相关能力</h3>
+        <div class="chips">
+          <span class="chip">AIGC 工具实操</span>
+          <span class="chip">AI 辅助设计与创作</span>
+          <span class="chip">多模态内容理解</span>
+          <span class="chip">提示词撰写</span>
+          <span class="chip">自学跟进 AI 前沿动态</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>💼 办公与协作</h3>
+        <div class="chips">
+          <span class="chip">Word</span>
+          <span class="chip">Excel</span>
+          <span class="chip">PowerPoint</span>
+          <span class="chip">活动策划</span>
+          <span class="chip">项目管理</span>
+          <span class="chip">跨部门沟通协调</span>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="projects">
+<section id="honors">
   <div class="wrap">
-    <h2 class="sec-title reveal">项目</h2>
-    <p class="sec-sub reveal">Projects I've built</p>
-    <div class="projects">
-      <div class="card proj reveal">
-        <h3>🌐 个人网站</h3>
-        <p>你正在浏览的这个网站！使用原生 HTML / CSS / JavaScript 构建，深色主题、响应式布局，通过 GitHub Actions 自动部署到 GitHub Pages。</p>
-        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
-        <a class="proj-link" href="https://github.com/zhanghuiwen2005/zhanghuiwen2005.github.io" target="_blank" rel="noopener">查看源码 →</a>
+    <h2 class="sec-title reveal">荣誉奖项</h2>
+    <p class="sec-sub reveal">HONORS &amp; AWARDS</p>
+    <div class="honors">
+      <div class="card honor reveal">
+        <div class="medal">🏅</div>
+        <div>
+          <h3>米兰设计周中国高校设计学科师生优秀作品展 · 天津赛区二等奖</h3>
+          <p>国家级设计赛事平台，作品经校级选拔晋级赛区评审</p>
+        </div>
       </div>
-      <div class="card proj reveal">
-        <h3>📦 项目占位（敬请期待）</h3>
-        <p>更多项目正在开发中，这里会持续更新我的最新作品，欢迎关注我的 GitHub 动态。</p>
-        <div class="tags"><span class="tag">Coming Soon</span></div>
-        <a class="proj-link" href="https://github.com/zhanghuiwen2005?tab=repositories" target="_blank" rel="noopener">我的仓库 →</a>
+      <div class="card honor reveal">
+        <div class="medal">🏆</div>
+        <div>
+          <h3>"津彩智绘 · AI 创生未来" AIGC 创作赛 · 二等奖</h3>
+          <p>以 AI 生成内容为核心的比赛，体现 AI 工具的实际运用与创作能力</p>
+        </div>
       </div>
-      <div class="card proj re
+      <div class="card honor reveal">
+        <div class="medal">🥇</div>
+        <div>
+          <h3>数字艺术学院第五届学业作品展 · 一等奖</h3>
+          <p>学院专业作品展最高奖项（2026-2027 第一学期）</p>
+        </div>
+      </div>
+      <div class="card honor reveal">
+        <div class="medal">🥉</div>
+        <div>
+          <h3>数字艺术学院第四届学业作品展 · 三等奖</h3>
+          <p>学院专业作品展获奖（2024-2025 第一学期）</p>
+        </div>
+      </div>
+      <div class="card honor reveal">
+        <div class="medal">⭐</div>
+        <div>
+          <h3>多项单项奖学金</h3>
+          <p>2024-2025、2025-2026 学年连续获得学院单项奖学金</p>
+        </div>
+      </div>
+      <div class="card honor reveal">
+        <div class="medal">💙</div>
+        <div>
+          <h3>"优秀班集体" / "优秀小辅导员" 荣誉</h3>
+          <p>所带班级获评优秀班集体，个人获评优秀小辅导员</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="campus">
+  <div class="wrap">
+    <h2 class="sec-title reveal">校园经历</h2>
+    <p class="sec-sub reveal">CAMPUS EXPERIENCE</p>
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <h3>班长</h3>
+        <div class="time">2024.09 — 至今</div>
+        <p>独立组织班集体各项活动，推动班级出勤率达年级 TOP1，带领班级荣获"优秀班集体"称号。锻炼了执行力、责任感与组织协调能力。</p>
+      </div>
+      <div class="tl-item">
+        <h3>新生小辅导员</h3>
+        <div class="time">2025.09</div>
+        <p>接待新生及家长、协助新生熟悉校园，组织新生参与课程、会议等活动，获评"优秀小辅导员"。擅长把复杂流程讲得清晰易懂。</p>
+      </div>
+      <div class="tl-item">
+        <h3>学生社团 · 活动策划</h3>
+        <div class="time">2024 — 至今</div>
+        <p>参与策划并组织多个学院比赛（校园歌手大赛、知识竞赛等），具备完整的活动策划与现场执行经验。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2 class="sec-title reveal">联系我</h2>
+    <p class="sec-sub reveal">CONTACT · 期待与你交流合作</p>
+    <div class="contact-links reveal">
+      <a href="mailto:zhanghuiwen2005@outlook.com">📧 zhanghuiwen2005@outlook.com</a>
+      <a href="tel:17643423201">📱 176 4342 3201</a>
+      <a href="https://github.com/zhanghuiwen2005" target="_blank" rel="noopener">💻 GitHub</a>
+      <a href="javascript:void(0)">📍 长春</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    © <span id="year"></span> 张慧雯 · 数字媒体技术 × AI
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+const phrases=[
+  "专业排名年级前 10%，设计功底扎实 ✨",
+  "AIGC 创作赛二等奖，AI 实操经验 🏆",
+  "自学 AI，目标长期深耕人工智能行业 🚀",
+  "用设计的审美与细致，保障数据标注质量 🎯"
+];
+let pi=0,ci=0,deleting=false;
+const typed=document.getElementById("typed");
+(function type(){
+  const cur=phrases[pi];
+  typed.textContent=cur.slice(0,ci);
+  if(!deleting&&ci<cur.length){ci++;setTimeout(type,85);}
+  else if(!deleting&&ci===cur.length){deleting=true;setTimeout(type,1800);}
+  else if(deleting&&ci>0){ci--;setTimeout(type,40);}
+  else{deleting=false;pi=(pi+1)%phrases.length;setTimeout(type,320);}
+})();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target);}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+const toTop=document.getElementById("toTop");
+addEventListener("scroll",()=>toTop.classList.toggle("show",scrollY>500));
+toTop.onclick=()=>scrollTo({top:0,behavior:"smooth"});
+
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

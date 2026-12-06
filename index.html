@@ -86,6 +86,7 @@ section{padding:52px 0}
 .work p{color:var(--muted);font-size:13.5px}
 .work.full{grid-column:1/-1}
 .work.full .media video{max-height:420px}
+.award-tag{display:inline-flex;align-items:center;gap:5px;margin-top:10px;padding:5px 13px;border-radius:999px;background:linear-gradient(135deg,#fff7e0,#ffe9b8);color:#92400e;font-size:12px;font-weight:700;border:1px solid #f5d67a}
 
 .timeline{position:relative;padding-left:26px;border-left:2px solid #ddd3f5}
 .tl-item{position:relative;padding-bottom:26px}
@@ -240,12 +241,14 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
 <section id="works">
   <div class="wrap">
     <h2 class="sec-title reveal">作品展示</h2>
-    <p class="sec-sub reveal">PORTFOLIO · AI 创作与设计作品精选</p>
+    <p class="sec-sub reveal">PORTFOLIO · 获奖作品与设计精选</p>
     <div class="filter-bar reveal">
       <button class="filter-btn active" data-f="all">全部</button>
       <button class="filter-btn" data-f="ai">AI 创作</button>
       <button class="filter-btn" data-f="ux">交互设计</button>
       <button class="filter-btn" data-f="design">平面设计</button>
+      <button class="filter-btn" data-f="space">空间设计</button>
+      <button class="filter-btn" data-f="photo">摄影</button>
     </div>
     <div class="works-grid">
 
@@ -260,6 +263,56 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
           <span class="cat">AI 创作 · AIGC 视频</span>
           <h3>《津门夜韵》天津城市 AI 宣传片（102 秒）</h3>
           <p>使用 Hailuo AI（MiniMax）生成的城市题材短片。从分镜构思、提示词撰写、素材筛选到剪辑配乐全流程独立完成，对 AI 生成画面的一致性控制与瑕疵识别有大量一手经验。</p>
+        </div>
+      </div>
+
+      <div class="card work full reveal" data-cat="space">
+        <div class="media"><img src="https://sfile.chatglm.cn/workspace/image/8e/8e80135b1f.jpg" alt="口袋之鸢游园设计展板" loading="lazy"></div>
+        <div class="info">
+          <span class="cat">空间设计 · 团队作品（担任负责人）</span>
+          <h3>《口袋之"鸢"——观音桥街道建北一村游园设计》</h3>
+          <p>面向重庆市"山水之城·美丽之地"社区规划微更新行动的小微空间城市设计方案，以纸鸢文化串联全龄友好游园：完整产出区位/交通/业态分析、彩色总平面图、效果渲染与鸟瞰图，带领团队完成全流程设计与展板制作。</p>
+          <span class="award-tag">🏅 米兰设计周中国高校设计学科师生优秀作品展 · 天津赛区二等奖</span>
+        </div>
+      </div>
+
+      <div class="card work reveal" data-cat="ai">
+        <div class="media"><img src="https://sfile.chatglm.cn/workspace/image/76/7674c6af65.jpg" alt="莲年有余 AIGC 年画创作" loading="lazy"></div>
+        <div class="info">
+          <span class="cat">AI 创作 · AIGC 图像</span>
+          <h3>《莲年有余》杨柳青年画 AI 再创作</h3>
+          <p>以天津杨柳青年画经典题材为灵感，通过多轮提示词迭代与画面精修，再现连年有余的传统吉祥意象，兼顾 AI 生成质感与传统工笔韵味。</p>
+          <span class="award-tag">🏆 天津市"莲年有余"主题创作赛 · AIGC 赛道二等奖</span>
+        </div>
+      </div>
+
+      <div class="card work reveal" data-cat="ai">
+        <div class="media"><img src="https://sfile.chatglm.cn/workspace/image/d8/d83de980de.jpg" alt="非遗燕子纹样 AIGC 创作" loading="lazy"></div>
+        <div class="info">
+          <span class="cat">AI 创作 · AIGC 图案</span>
+          <h3>《青花燕语》非遗纹样 AI 图案设计</h3>
+          <p>以传统风筝燕子与青花瓷纹样为母题，AI 生成对称团花图案，蓝白配色结合传统回纹边框，探索非遗元素的现代表达。</p>
+          <span class="award-tag">🥇 校第二届 AIGC 创作赛 · 非遗赛道一等奖</span>
+        </div>
+      </div>
+
+      <div class="card work reveal" data-cat="photo">
+        <div class="media"><img src="https://sfile.chatglm.cn/workspace/image/df/df86042711.jpg" alt="豆娘微距摄影" loading="lazy"></div>
+        <div class="info">
+          <span class="cat">摄影 · 微距</span>
+          <h3>微距摄影《初夏的豆娘》</h3>
+          <p>捕捉豆娘稚体栖息枝头的细节瞬间，浅景深下昆虫复眼与翅脉纹理清晰可见，考验对焦精度与光影把控。</p>
+          <span class="award-tag">📸 数字艺术学院摄影大赛一等奖</span>
+        </div>
+      </div>
+
+      <div class="card work reveal" data-cat="photo">
+        <div class="media"><img src="https://sfile.chatglm.cn/workspace/image/ec/ec1b5a0898.jpg" alt="湿地风光摄影" loading="lazy"></div>
+        <div class="info">
+          <span class="cat">摄影 · 风光</span>
+          <h3>湿地风光《守望》</h3>
+          <p>木栈道上的蓑衣背影与层叠绿意构成夏日湿地画卷，前景枝叶自然框景，画面层次与氛围光效兼备。</p>
+          <span class="award-tag">🥇 数字艺术学院第五届学业优秀作品展一等奖</span>
         </div>
       </div>
 
@@ -323,38 +376,38 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
     <p class="sec-sub reveal">HONORS &amp; AWARDS</p>
     <div class="honors">
       <div class="card honor reveal">
+        <div class="medal">🏅</div>
+        <div>
+          <h3>米兰设计周中国高校设计学科师生优秀作品展 · 天津赛区二等奖</h3>
+          <p>国际设计赛事平台，作品经校级选拔晋级赛区评审（作品见上方《口袋之"鸢"》）</p>
+        </div>
+      </div>
+      <div class="card honor reveal">
         <div class="medal">🏆</div>
         <div>
           <h3>天津市"莲年有余"主题创作赛 · AIGC 赛道二等奖</h3>
-          <p>市级创作赛事，AI 生成内容赛道</p>
+          <p>市级创作赛事，AI 生成内容赛道（作品见上方《莲年有余》）</p>
         </div>
       </div>
       <div class="card honor reveal">
         <div class="medal">🥇</div>
         <div>
           <h3>校第二届 AIGC 创作赛 · 非遗赛道一等奖</h3>
-          <p>以 AI 创作呈现非遗主题，获赛道最高奖项</p>
-        </div>
-      </div>
-      <div class="card honor reveal">
-        <div class="medal">📸</div>
-        <div>
-          <h3>数字艺术学院摄影大赛一等奖</h3>
-          <p>学院摄影赛事最高奖项</p>
+          <p>赛道最高奖项，AI 创作呈现非遗主题（作品见上方《青花燕语》）</p>
         </div>
       </div>
       <div class="card honor reveal">
         <div class="medal">🥇</div>
         <div>
           <h3>数字艺术学院第五届学业优秀作品展一等奖</h3>
-          <p>学院专业作品展最高奖项</p>
+          <p>学院专业作品展最高奖项（作品见上方《守望》）</p>
         </div>
       </div>
       <div class="card honor reveal">
-        <div class="medal">🏅</div>
+        <div class="medal">📸</div>
         <div>
-          <h3>米兰设计周中国高校设计学科师生优秀作品展 · 天津赛区二等奖</h3>
-          <p>国际设计赛事平台，作品经校级选拔晋级赛区评审</p>
+          <h3>数字艺术学院摄影大赛一等奖</h3>
+          <p>学院摄影赛事最高奖项（作品见上方《初夏的豆娘》）</p>
         </div>
       </div>
       <div class="card honor reveal">

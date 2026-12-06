@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>张辉文 | 个人网站</title>
+<meta name="description" content="张辉文的个人网站 — 关于我、技能、项目与联系方式">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+<style>
+:root{
+  --bg:#0b0f19;
+  --bg-soft:#111827;
+  --card:#161f31;
+  --border:#243049;
+  --text:#e5edf8;
+  --muted:#8fa0bd;
+  --accent:#5eead4;
+  --accent2:#818cf8;
+  --grad:linear-gradient(120deg,#5eead4,#818cf8 55%,#e879f9);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden;
+}
+/* ---- 背景光晕 ---- */
+.glow{position:fixed;border-radius:50%;filter:blur(120px);opacity:.22;pointer-events:none;z-index:0}
+.glow1{width:520px;height:520px;background:var(--accent);top:-180px;left:-120px}
+.glow2{width:480px;height:480px;background:var(--accent2);top:30%;right:-160px}
+.glow3{width:420px;height:420px;background:#e879f9;bottom:-160px;left:30%}
+.wrap{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* ---- 导航 ---- */
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(11,15,25,.72);border-bottom:1px solid var(--border)}
+.nav-inner{max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;font-size:18px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-links{display:flex;gap:26px}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:14.5px;transition:color .2s}
+.nav-links a:hover{color:var(--accent)}
+
+/* ---- Hero ---- */
+header{padding:110px 0 90px;text-align:center}
+.avatar{width:128px;height:128px;border-radius:50%;border:3px solid transparent;background:var(--grad) border-box;box-shadow:0 12px 40px rgba(129,140,248,.35);animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+header h1{margin-top:28px;font-size:clamp(30px,5vw,52px);letter-spacing:.5px}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+header p.tagline{margin-top:14px;color:var(--muted);font-size:clamp(15px,2.4vw,19px);max-width:640px;margin-inline:auto}
+.tagline .cursor{display:inline-block;width:2px;height:1.1em;background:var(--accent);vertical-align:-0.15em;margin-left:4px;animation:blink 1s step-end infinite}
+@keyframes blink{50%{opacity:0}}
+.hero-btns{margin-top:36px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:600;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--grad);color:#0b0f19;box-shadow:0 8px 24px rgba(94,234,212,.25)}
+.btn-ghost{color:var(--text);border:1px solid var(--border);background:rgba(255,255,255,.03)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---- 区块 ---- */
+section{padding:72px 0}
+.sec-title{font-size:clamp(22px,3.4vw,30px);margin-bottom:8px}
+.sec-title::before{content:"# ";color:var(--accent)}
+.sec-sub{color:var(--muted);font-size:15px;margin-bottom:36px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:26px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+
+/* ---- 关于 ---- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.about-grid .card p{color:var(--muted);font-size:15px}
+.about-grid .card h3{margin-bottom:10px;font-size:17px}
+.about-grid .card h3 span{margin-right:8px}
+
+/* ---- 技能 ---- */
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skill{padding:9px 18px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.03);font-size:14.5px;color:var(--text);transition:all .2s}
+.skill:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+
+/* ---- 项目 ---- */
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.proj h3{font-size:18px;margin-bottom:10px}
+.proj p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:12.5px;padding:4px 12px;border-radius:999px;background:rgba(94,234,212,.1);color:var(--accent);border:1px solid rgba(94,234,212,.25)}
+.proj-link{display:inline-block;margin-top:16px;color:var(--accent2);text-decoration:none;font-size:14px;font-weight:600}
+.proj-link:hover{text-decoration:underline}
+
+/* ---- 时间线 ---- */
+.timeline{position:relative;padding-left:28px;border-left:2px solid var(--border)}
+.tl-item{position:relative;padding-bottom:30px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;left:-35px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--grad);box-shadow:0 0 12px rgba(129,140,248,.6)}
+.tl-item h3{font-size:16.5px}
+.tl-item .time{color:var(--accent);font-size:13px;margin:2px 0 6px}
+.tl-item p{color:var(--muted);font-size:14.5px}
+
+/* ---- 联系 ---- */
+.contact{text-align:center}
+.contact-links{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.contact-links a{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);text-decoration:none;font-size:15px;transition:all .2s}
+.contact-links a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-3px)}
+
+/* ---- 页脚 ---- */
+footer{border-top:1px solid var(--border);padding:30px 0;text-align:center;color:var(--muted);font-size:13.5px}
+footer .heart{color:#f472b6}
+
+/* ---- 入场动画 ---- */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.on{opacity:1;transform:none}
+
+/* ---- 回到顶部 ---- */
+#toTop{position:fixed;right:24px;bottom:24px;width:46px;height:46px;border-radius:50%;border:1px solid var(--border);background:var(--card);color:var(--accent);font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:all .3s;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{border-color:var(--accent)}
+
+@media (max-width:640px){
+  .about-grid{grid-template-columns:1fr}
+  .nav-links{gap:14px}
+  header{padding:80px 0 60px}
+  section{padding:56px 0}
+}
+</style>
+</head>
+<body>
+
+<div class="glow glow1"></div>
+<div class="glow glow2"></div>
+<div class="glow glow3"></div>
+
+<nav>
+  <div class="nav-inner">
+    <div class="logo">zhanghuiwen.dev</div>
+    <div class="nav-links">
+      <a href="#about">关于</a>
+      <a href="#skills">技能</a>
+      <a href="#projects">项目</a>
+      <a href="#timeline">经历</a>
+      <a href="#contact">联系</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <img class="avatar" src="https://avatars.githubusercontent.com/u/365226830?v=4" alt="头像">
+    <h1>你好，我是 <span class="grad-text">张辉文</span> 👋</h1>
+    <p class="tagline"><span id="typed"></span><span class="cursor"></span></p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="#projects">查看我的项目</a>
+      <a class="btn btn-ghost" href="https://github.com/zhanghuiwen2005" target="_blank" rel="noopener">⭐ GitHub 主页</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2 class="sec-title reveal">关于我</h2>
+    <p class="sec-sub reveal">Who am I</p>
+    <div class="about-grid">
+      <div class="card reveal">
+        <h3>🚀 自我介绍</h3>
+        <p>我是一名热爱技术的开发者，喜欢用代码解决实际问题，对 Web 开发和新技术保持强烈的好奇心。相信持续学习与动手实践是成长的最好方式。</p>
+      </div>
+      <div class="card reveal">
+        <h3>🎯 我在做的事</h3>
+        <p>目前专注于 Web 全栈开发与个人项目实践，同时不断探索云计算、开源社区与效率工具，希望用技术创造有价值的产品。</p>
+      </div>
+      <div class="card reveal">
+        <h3>💡 我信奉的理念</h3>
+        <p>简单优于复杂，清晰优于聪明。写可维护的代码，做有用的产品，保持真诚与开放的心态。</p>
+      </div>
+      <div class="card reveal">
+        <h3>☕ 工作之外</h3>
+        <p>喜欢阅读、运动和探索新鲜事物，也乐于在社区里分享所学，结识志同道合的朋友。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2 class="sec-title reveal">技能栈</h2>
+    <p class="sec-sub reveal">Skills &amp; Tools</p>
+    <div class="skills reveal">
+      <span class="skill">HTML5 / CSS3</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">Python</span>
+      <span class="skill">Git / GitHub</span>
+      <span class="skill">Linux</span>
+      <span class="skill">SQL</span>
+      <span class="skill">Node.js</span>
+      <span class="skill">Markdown</span>
+      <span class="skill">Docker（学习中）</span>
+      <span class="skill">AI 工具</span>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2 class="sec-title reveal">项目</h2>
+    <p class="sec-sub reveal">Projects I've built</p>
+    <div class="projects">
+      <div class="card proj reveal">
+        <h3>🌐 个人网站</h3>
+        <p>你正在浏览的这个网站！使用原生 HTML / CSS / JavaScript 构建，深色主题、响应式布局，通过 GitHub Actions 自动部署到 GitHub Pages。</p>
+        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
+        <a class="proj-link" href="https://github.com/zhanghuiwen2005/zhanghuiwen2005.github.io" target="_blank" rel="noopener">查看源码 →</a>
+      </div>
+      <div class="card proj reveal">
+        <h3>📦 项目占位（敬请期待）</h3>
+        <p>更多项目正在开发中，这里会持续更新我的最新作品，欢迎关注我的 GitHub 动态。</p>
+        <div class="tags"><span class="tag">Coming Soon</span></div>
+        <a class="proj-link" href="https://github.com/zhanghuiwen2005?tab=repositories" target="_blank" rel="noopener">我的仓库 →</a>
+      </div>
+      <div class="card proj re

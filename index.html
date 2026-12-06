@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>张慧雯 | 个人简历 · 数字媒体技术 × AI</title>
+<title>张慧雯 Wendy Zhang | 个人简历 · 数字媒体技术 × AI</title>
 <meta name="description" content="张慧雯的个人简历 — 数字媒体技术专业在读，AIGC 创作双奖得主，求职 AI 数据方向实习">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💜</text></svg>">
 <style>
@@ -39,6 +39,7 @@ header{padding:64px 0 56px;text-align:center}
 h1{font-size:clamp(30px,5vw,46px);letter-spacing:2px}
 h1 .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .role{margin-top:10px;color:var(--muted);font-size:clamp(15px,2.4vw,18px)}
+.en-name{margin-top:6px;color:var(--accent);font-size:13.5px;font-weight:600;letter-spacing:5px;text-transform:uppercase}
 .tagline{margin-top:6px;color:var(--muted);font-size:14.5px;min-height:1.8em}
 .tagline .cursor{display:inline-block;width:2px;height:1.05em;background:var(--primary);vertical-align:-0.12em;margin-left:3px;animation:blink 1s step-end infinite}
 @keyframes blink{50%{opacity:0}}
@@ -147,6 +148,7 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
 <header>
   <div class="wrap">
     <h1>你好，我是 <span class="grad-text">张慧雯</span></h1>
+    <p class="en-name">Wendy Zhang</p>
     <p class="role">数字媒体技术专业在读 · AIGC 创作者</p>
     <p class="tagline"><span id="typed"></span><span class="cursor"></span></p>
     <div class="intent"><span class="dot"></span>求职意向：AI 数据标注实习生（图像 / 视频 / 3D 均可 · 长春）</div>
@@ -467,6 +469,7 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
 <button id="toTop" aria-label="回到顶部">↑</button>
 
 <script>
+// 打字机效果
 const phrases=[
   "数字媒体技术在读，年级前 10% ✨",
   "市级 AIGC 二等奖 + 校级一等奖，AI 实操派 🏆",
@@ -484,6 +487,7 @@ const typed=document.getElementById("typed");
   else{deleting=false;pi=(pi+1)%phrases.length;setTimeout(type,320);}
 })();
 
+// 作品筛选
 document.querySelectorAll(".filter-btn").forEach(btn=>{
   btn.addEventListener("click",()=>{
     document.querySelectorAll(".filter-btn").forEach(b=>b.classList.remove("active"));
@@ -495,9 +499,11 @@ document.querySelectorAll(".filter-btn").forEach(btn=>{
   });
 });
 
+// 滚动入场动画
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target);}}),{threshold:.08});
 document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 
+// 回到顶部
 const toTop=document.getElementById("toTop");
 addEventListener("scroll",()=>toTop.classList.toggle("show",scrollY>500));
 toTop.onclick=()=>scrollTo({top:0,behavior:"smooth"});
